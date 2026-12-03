@@ -168,7 +168,7 @@ def parse(path):
         lines = ch.split("\n")
         q = {"title": lines[0].strip().rstrip("-").strip()}
         i = 1
-        while i < len(lines) and re.match(r"^[a-z]+:\s", lines[i]):
+        while i < len(lines) and re.match(r"^[a-z_]+:\s", lines[i]):
             k, v = lines[i].split(":", 1)
             q[k.strip()] = v.strip()
             i += 1
@@ -319,6 +319,11 @@ def page(q, by_slug):
                     "uploadDate": iso_datetime("2026-10-30"),
                     **({"duration": CLIP_DURATIONS[q["clip"]]} if q["clip"] in CLIP_DURATIONS else {}),
                     "contentUrl": f"{SITE}/assets/video/{q['clip']}.mp4",
+                    **({  # once the clip is live as a YouTube Short, point at it instead
+                        "uploadDate": iso_datetime(q["youtube_short"].split()[1]),
+                        "embedUrl": f"https://www.youtube-nocookie.com/embed/{q['youtube_short'].split()[0]}",
+                        "contentUrl": f"https://www.youtube.com/shorts/{q['youtube_short'].split()[0]}",
+                    } if q.get("youtube_short") else {}),
                 } if q.get("clip") else {
                     "thumbnailUrl": f"https://i.ytimg.com/vi/{vid}/hqdefault.jpg",
                     "uploadDate": iso_datetime(upload),
@@ -348,8 +353,16 @@ def page(q, by_slug):
             src_items.append(f'<li><span class="qa-ts">{ts}</span><span>{name}</span></li>')
     if q.get("clip"):
         c = q["clip"]
+        if q.get("youtube_short"):
+            sid = q["youtube_short"].split()[0]
+            player = (f'<iframe class="qa-clip__player" src="https://www.youtube-nocookie.com/embed/{sid}?rel=0" '
+                      f'title="Jay Weinberg answers: {html.escape(q["title"])}" loading="lazy" '
+                      'allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>')
+        else:
+            player = (f'<video class="qa-clip__player" src="/assets/video/{c}.mp4" poster="/assets/video/{c}.jpg" controls playsinline preload="none" '
+                      f'title="Jay Weinberg answers: {html.escape(q["title"])}"></video>')
         video_html = f"""<figure class="qa-clip">
-      <video src="/assets/video/{c}.mp4" poster="/assets/video/{c}.jpg" controls playsinline preload="none" title="Jay Weinberg answers: {html.escape(q['title'])}"></video>
+      {player}
       <figcaption class="qa-clip__side">
         <span class="qa-video__label">Jay answers it</span>
         <p>A short clip from his webinar for residents and fellows, with captions.</p>

@@ -8,8 +8,6 @@ Short answer
 
 GSI stands for guaranteed standard issue. It's a disability policy offered to residents and fellows at certain teaching hospitals that doesn't ask health questions. The insurance company gives you the policy without looking at your medical records, usually within a few days.
 
-[Jay Weinberg answers: What is a GSI disability insurance policy? (video)](https://www.pgy1.com/assets/video/what-is-gsi-disability-insurance.mp4)
-
 A short clip from his webinar for residents and fellows, with captions.
 
 [Watch the full webinar from 16:26](https://www.youtube.com/watch?v=4ya8ytnG_iA&t=986s)
