@@ -64,6 +64,13 @@ def is_draft(q):
     return q.get("draft", "").strip().lower() in ("yes", "true", "1")
 
 
+def q_dates(q):
+    """(published, updated) for a page. `published:` / `updated:` in the content file override the
+    site-wide dates, so a page added later doesn't claim the launch date (sitemap lastmod reads dateModified)."""
+    pub = q.get("published", PUBLISHED).strip()
+    return pub, q.get("updated", pub if q.get("published") else UPDATED).strip()
+
+
 def page_title(q, limit=60):
     """<title> for a question page: the question itself when it fits, otherwise the shorter `seo:` line
     from the content file. The H1 always stays the full question."""
@@ -307,8 +314,8 @@ def page(q, by_slug):
                 "url": url,
                 "author": JAY,
                 "publisher": {"@id": SITE + "/#organization"},
-                "datePublished": PUBLISHED,
-                "dateModified": UPDATED,
+                "datePublished": q_dates(q)[0],
+                "dateModified": q_dates(q)[1],
                 "mainEntityOfPage": url,
             },
             {
@@ -411,7 +418,7 @@ def page(q, by_slug):
     <h1>{html.escape(q['title'])}</h1>
     <div class="qa-author">
       <span class="qa-author__mark"><img src="/assets/images/Icon.svg" alt="" width="22" height="22" /></span>
-      <span><strong>Jay Weinberg, CLU, ChFC</strong><span>Physician disability insurance specialist · PGY1 Financial Solutions</span><span class="qa-dateline">{"Reviewed by Jay · " if REVIEWED_BY_JAY else ""}Updated <time datetime="{UPDATED}">{pretty_date(UPDATED)}</time></span></span>
+      <span><strong>Jay Weinberg, CLU, ChFC</strong><span>Physician disability insurance specialist · PGY1 Financial Solutions</span><span class="qa-dateline">{"Reviewed by Jay · " if REVIEWED_BY_JAY else ""}Updated <time datetime="{q_dates(q)[1]}">{pretty_date(q_dates(q)[1])}</time></span></span>
     </div>
   </div>
 </header>

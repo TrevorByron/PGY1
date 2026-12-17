@@ -2,7 +2,7 @@
 
 # What if I need more coverage than a GSI policy allows?
 
-**Jay Weinberg, CLU, ChFC** Physician disability insurance specialist · PGY1 Financial Solutions · Updated October 30, 2026
+**Jay Weinberg, CLU, ChFC** Physician disability insurance specialist · PGY1 Financial Solutions · Updated December 17, 2026
 
 Short answer
 

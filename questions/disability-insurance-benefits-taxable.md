@@ -2,7 +2,7 @@
 
 # Are disability insurance benefits taxable?
 
-**Jay Weinberg, CLU, ChFC** Physician disability insurance specialist · PGY1 Financial Solutions · Updated October 30, 2026
+**Jay Weinberg, CLU, ChFC** Physician disability insurance specialist · PGY1 Financial Solutions · Updated December 17, 2026
 
 Short answer
 

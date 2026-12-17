@@ -32,6 +32,11 @@ for dirpath, dirs, files in os.walk(ROOT):
     t = re.search(r'"dateModified":\s*"([\d-]+)"', s)
     urls.append((u, t.group(1) if t else HAND.get(u, UPDATED)))
 
+# the questions hub changes whenever a question page is added or updated
+HUB = "https://www.pgy1.com/questions/"
+urls = [(u, max([d] + [d2 for u2, d2 in urls if u2.startswith(HUB) and u2 != HUB]) if u == HUB else d) for u, d in urls]
+
+
 def order(u):
     path = u[0].replace("https://www.pgy1.com", "")
     return (path != "/", path.count("/"), path)
