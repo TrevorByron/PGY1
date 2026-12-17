@@ -41,6 +41,7 @@ Jay is upfront about this in his webinars. He's not a student loan specialist, a
 
 Full recordings on [his YouTube channel](https://www.youtube.com/@JayWeinbergDisabilityInsurance).
 
+- [GSI Disability Insurance for Resident Physicians by Jay Weinberg of PGY1 Financial Solutions](https://www.youtube.com/watch?v=pvfLWFHDsp0)
 - [Disability Insurance for Residents and Fellows Winter 2027](https://www.youtube.com/watch?v=zWMMN99n4a8)
 - [Disability Insurance and GSI Policies for Resident and Fellow Physicians](https://www.youtube.com/watch?v=4ya8ytnG_iA)
 - [Masterclass - Disability Insurance and GSI Policies for Resident and Fellow Physicians](https://www.youtube.com/watch?v=OGv0T4QPqWo)

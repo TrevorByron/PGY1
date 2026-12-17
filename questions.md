@@ -30,6 +30,7 @@ Guaranteed standard issue: the no-health-questions option many teaching hospital
 - [Does a GSI policy cover hobbies like scuba diving or rock climbing? · The GSI policies I'm talking about overlook pre-existing conditions and hazardous activities.](https://www.pgy1.com/questions/gsi-hazardous-activities/)
 - [Can I get disability insurance as a resident with type 1 diabetes? · It depends on who you go to. If you go to an insurance professional that can't offer you a GSI policy, it's highly unlikely you'd be able to get a policy.](https://www.pgy1.com/questions/disability-insurance-type-1-diabetes/)
 - [My hospital isn't on the GSI list. Could there still be a GSI policy? · Possibly. If your hospital isn't listed, that does not mean a special disability policy doesn't exist.](https://www.pgy1.com/questions/hospital-not-on-gsi-list/)
+- [What if I need more coverage than a GSI policy allows? · The Guardian GSI has a $15,000 upper limit for when you flex up the policy, assuming you structure it in a way that can get you there.](https://www.pgy1.com/questions/more-coverage-than-gsi/)
 
 ## Choosing a policy
 
@@ -44,6 +45,7 @@ The wording and features that decide whether a policy actually pays.
 - [What happens in medical underwriting, and can an exclusion be removed later? · The insurer reviews your health history, medical records, prescriptions, billing codes and family history, then either covers you for everything, postpones or declines, or offers a policy with exclusions, ratings or modifications.](https://www.pgy1.com/questions/medical-underwriting-exclusions/)
 - [Should I price shop disability insurance? · No. The stronger policies are naturally going to cost a bit more than the scaled-back ones.](https://www.pgy1.com/questions/price-shopping-disability-insurance/)
 - [A friend or relative sells insurance. Should I use them for disability insurance? · Not just because they sell insurance. Very few insurance professionals specialize in helping physicians, and even fewer have access to the exclusive GSI policies.](https://www.pgy1.com/questions/friend-or-family-who-sells-insurance/)
+- [Are disability insurance benefits taxable? · It depends on who pays for the policy. With a group policy, the employer typically picks up the tab, and if you need to collect, the benefits would be taxable.](https://www.pgy1.com/questions/disability-insurance-benefits-taxable/)
 
 ## Medical school to residency
 
