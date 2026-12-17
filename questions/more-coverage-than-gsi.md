@@ -8,13 +8,15 @@ Short answer
 
 The Guardian GSI has a $15,000 upper limit for when you flex up the policy, assuming you structure it in a way that can get you there. If you have a very, very high earnings potential, we may get you a GSI policy and then structure a medically underwritten policy on top of that GSI policy.
 
+A note from Jay
+
+Eligibility questions and limitations are as of winter 2027 and can change without notice.
+
 [Jay Weinberg answers: What if I need more coverage than a GSI policy allows? (video)](https://www.pgy1.com/assets/video/more-coverage-than-gsi.mp4)
 
 A short clip from his webinar for residents and fellows, with captions.
 
 [Watch the full webinar from 22:02](https://www.youtube.com/watch?v=pvfLWFHDsp0&t=1322s)
-
-note: Eligibility questions and limitations are as of winter 2027 and can change without notice.
 
 ## The $15,000 cap
 
